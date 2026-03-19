@@ -1,0 +1,74 @@
+/* Testimonials.css */
+.testimonials {
+  background: linear-gradient(135deg, #e48d6f, #d47657);
+  color: white;
+}
+
+.testimonials .section-title {
+  color: white;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.testimonial-card {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+.testimonial-quote-icon {
+  font-size: 4rem;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  opacity: 0.2;
+  color: white;
+}
+
+.testimonial-text {
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.testimonial-name {
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.testimonial-desc {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}

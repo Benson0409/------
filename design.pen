@@ -1,0 +1,4185 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "1nFQb",
+      "x": -1490,
+      "y": -4096,
+      "name": "Public - Desktop",
+      "width": 1440,
+      "height": 3400,
+      "fill": "#FFF9F2",
+      "layout": "vertical",
+      "gap": 36,
+      "padding": 64,
+      "children": [
+        {
+          "type": "frame",
+          "id": "yZRuf",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#FFF1D6",
+          "cornerRadius": 20,
+          "gap": 32,
+          "padding": [
+            16,
+            24
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "uoXRh",
+              "name": "logo",
+              "fill": "#1F2937",
+              "content": "Sunny Nanny",
+              "fontFamily": "Fredoka",
+              "fontSize": 28,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "AB92Y",
+              "name": "headerCta",
+              "fill": "#111827",
+              "cornerRadius": 16,
+              "padding": [
+                8,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "f2AMl",
+                  "name": "headerCtaText",
+                  "fill": "#FFFFFF",
+                  "content": "立即預約",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j0a2Y",
+              "name": "Nav Bar",
+              "width": "fill_container",
+              "height": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x2KIJ",
+                  "name": "navItem1",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "2NfUQ",
+                      "name": "navItem1Text",
+                      "fill": "#1F2937",
+                      "content": "關於保母",
+                      "fontFamily": "Nunito",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MuLwG",
+                  "name": "navItem2",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0yRxZ",
+                      "name": "navItem2Text",
+                      "fill": "#1F2937",
+                      "content": "環境",
+                      "fontFamily": "Nunito",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "9JYrK",
+                  "name": "navItem3",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9AhZB",
+                      "name": "navItem3Text",
+                      "fill": "#1F2937",
+                      "content": "活動",
+                      "fontFamily": "Nunito",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "llLzv",
+                  "name": "navItem4",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 6,
+                  "padding": [
+                    8,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "86NTH",
+                      "name": "navItem4Text",
+                      "fill": "#1F2937",
+                      "content": "聯絡",
+                      "fontFamily": "Nunito",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0HVRD",
+          "name": "Geo Backdrop",
+          "width": "fill_container",
+          "height": 150,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "gap": 16,
+          "padding": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "bMdVn",
+              "name": "geoTopBlock1",
+              "width": 220,
+              "height": 80,
+              "fill": "#FF6B35",
+              "cornerRadius": 18
+            },
+            {
+              "type": "frame",
+              "id": "YJkwu",
+              "name": "geoTopBlock2",
+              "width": 120,
+              "height": 120,
+              "fill": "#3B82F6",
+              "cornerRadius": 999
+            },
+            {
+              "type": "frame",
+              "id": "T2HSb",
+              "name": "geoTopBlock3",
+              "width": 260,
+              "height": 80,
+              "fill": "#22C55E",
+              "cornerRadius": 18
+            },
+            {
+              "type": "frame",
+              "id": "ywC1X",
+              "name": "geoTopBlock4",
+              "width": 160,
+              "height": 80,
+              "fill": "#F59E0B",
+              "cornerRadius": 18
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VhS4u",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 560,
+          "gap": 40,
+          "children": [
+            {
+              "type": "frame",
+              "id": "gsMgI",
+              "name": "heroText",
+              "width": 520,
+              "height": 360,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z2zYx",
+                  "name": "Chip",
+                  "fill": "#E0F2FE",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YiQT9",
+                      "name": "heroChipText",
+                      "fill": "#0C4A6E",
+                      "content": "蒙特梭利 × 小班制",
+                      "fontFamily": "Nunito",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "CwyDX",
+                  "name": "heroTitle",
+                  "fill": "#111827",
+                  "content": "用遊戲與愛陪伴孩子成長",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Fredoka",
+                  "fontSize": 46,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "3k8tn",
+                  "name": "heroBody",
+                  "fill": "#374151",
+                  "content": "國際認證保母｜10年以上托育經驗｜小班制照護",
+                  "fontFamily": "Nunito",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "D0XSt",
+                  "name": "ctaRow",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hZMaV",
+                      "name": "cta",
+                      "fill": "#FF6B35",
+                      "cornerRadius": 18,
+                      "padding": [
+                        12,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k5lOn",
+                          "name": "ctaText",
+                          "fill": "#FFFFFF",
+                          "content": "預約參觀",
+                          "fontFamily": "Nunito",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VeCHf",
+                      "name": "secondary",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "padding": [
+                        12,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eLvU3",
+                          "name": "secondaryText",
+                          "fill": "#FF6B35",
+                          "content": "了解更多",
+                          "fontFamily": "Nunito",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nnZ0W",
+              "name": "Hero Carousel",
+              "width": 640,
+              "fill": "#FFE7D6",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IGwBa",
+                  "name": "Hero Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "asifsharif",
+                    "link": "https://unsplash.com/@asifsharif",
+                    "author": "asif sharif"
+                  },
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1754623034722-040225962671?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNDV8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 20
+                },
+                {
+                  "type": "frame",
+                  "id": "K3Hqh",
+                  "name": "dots",
+                  "height": 16,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zHj3j",
+                      "name": "dot1",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#1F2937",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8gjV2",
+                      "name": "dot2",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lejwj",
+                      "name": "dot3",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YwhjP",
+                  "name": "Carousel Controls",
+                  "width": "fill_container",
+                  "height": 28,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DA5FR",
+                      "name": "heroLeft",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "NqI3f",
+                          "name": "heroLeftText",
+                          "fill": "#111827",
+                          "content": "←",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "s4jNE",
+                      "name": "Progress Track",
+                      "width": "fill_container",
+                      "height": 8,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "n6hcP",
+                          "name": "Progress Fill",
+                          "width": 180,
+                          "height": 8,
+                          "fill": "#FF6B35",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CpHmQ",
+                      "name": "heroRight",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        4,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5RD9i",
+                          "name": "heroRightText",
+                          "fill": "#111827",
+                          "content": "→",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Bvrz8",
+                  "name": "Thumbnails",
+                  "width": "fill_container",
+                  "height": 44,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "5kbUG",
+                      "name": "heroThumb1",
+                      "width": 60,
+                      "height": 44,
+                      "fill": "#FDE68A",
+                      "cornerRadius": 10
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8vW6l",
+                      "name": "heroThumb2",
+                      "width": 60,
+                      "height": 44,
+                      "fill": "#FCA5A5",
+                      "cornerRadius": 10
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qWHQF",
+                      "name": "heroThumb3",
+                      "width": 60,
+                      "height": 44,
+                      "fill": "#93C5FD",
+                      "cornerRadius": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nYn1X",
+          "name": "Highlights",
+          "width": "fill_container",
+          "height": 150,
+          "gap": 20,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Vv6EN",
+              "name": "Highlight Card",
+              "width": "fill_container",
+              "height": 140,
+              "fill": "#FFF1D6",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OAfKk",
+                  "name": "cardATitle",
+                  "fill": "#111827",
+                  "content": "每日作息回報",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "mY1C1",
+                  "name": "cardABody",
+                  "fill": "#374151",
+                  "content": "吃睡玩學都可追蹤",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5P6K9",
+              "name": "Highlight Card",
+              "width": "fill_container",
+              "height": 140,
+              "fill": "#E8F0FF",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RfMfu",
+                  "name": "cardBTitle",
+                  "fill": "#111827",
+                  "content": "安全衛生第一",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "MRjBy",
+                  "name": "cardBBody",
+                  "fill": "#374151",
+                  "content": "每日消毒與空氣循環",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yXF3d",
+              "name": "Highlight Card",
+              "width": "fill_container",
+              "height": 140,
+              "fill": "#FDE2E4",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8tmEX",
+                  "name": "cardCTitle",
+                  "fill": "#111827",
+                  "content": "小班制照護",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 20,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "qHSfA",
+                  "name": "cardCBody",
+                  "fill": "#374151",
+                  "content": "1:3 更安心",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TFTKL",
+          "name": "About",
+          "width": "fill_container",
+          "height": 320,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "gap": 32,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "HTnMQ",
+              "name": "Nanny Portrait",
+              "metadata": {
+                "type": "unsplash",
+                "username": "europeana",
+                "link": "https://unsplash.com/@europeana",
+                "author": "Europeana"
+              },
+              "width": 360,
+              "height": 280,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1749755417237-1bc0ba8125f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNDh8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 24
+            },
+            {
+              "type": "frame",
+              "id": "Cf591",
+              "name": "aboutText",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "K1gAH",
+                  "name": "Geo Row",
+                  "width": "fill_container",
+                  "height": 18,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "5ONWH",
+                      "name": "aboutShape1",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#FF6B35",
+                      "cornerRadius": 4
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tBG5W",
+                      "name": "aboutShape2",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#3B82F6",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n5FMf",
+                      "name": "aboutShape3",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#10B981",
+                      "cornerRadius": 4
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "jtrnq",
+                  "name": "aboutTitle",
+                  "fill": "#111827",
+                  "content": "保母介紹",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 36,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "pVGzA",
+                  "name": "aboutBody",
+                  "fill": "#374151",
+                  "content": "王老師｜蒙特梭利理念｜兒童急救證照｜每日作息回報",
+                  "fontFamily": "Nunito",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "eZzU5",
+                  "name": "badgeRow",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "O8oJg",
+                      "name": "badge1",
+                      "fill": "#FFD166",
+                      "cornerRadius": 999,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jaXNq",
+                          "name": "badge1Text",
+                          "fill": "#1F2937",
+                          "content": "小班制 1:3",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7goDp",
+                      "name": "badge2",
+                      "fill": "#9BF6FF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ufWI8",
+                          "name": "badge2Text",
+                          "fill": "#1F2937",
+                          "content": "安全感官教具",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1l0ag",
+                      "name": "badge3",
+                      "fill": "#FFADAD",
+                      "cornerRadius": 999,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FAABF",
+                          "name": "badge3Text",
+                          "fill": "#1F2937",
+                          "content": "全天候回報",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oQR7r",
+          "name": "Geo Backdrop",
+          "width": "fill_container",
+          "height": 150,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "gap": 16,
+          "padding": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "gFjcy",
+              "name": "geoMidBlock1",
+              "width": 180,
+              "height": 80,
+              "fill": "#EC4899",
+              "cornerRadius": 18
+            },
+            {
+              "type": "frame",
+              "id": "TnJwf",
+              "name": "geoMidBlock2",
+              "width": 120,
+              "height": 120,
+              "fill": "#0EA5E9",
+              "cornerRadius": 999
+            },
+            {
+              "type": "frame",
+              "id": "vyA92",
+              "name": "geoMidBlock3",
+              "width": 260,
+              "height": 80,
+              "fill": "#14B8A6",
+              "cornerRadius": 18
+            },
+            {
+              "type": "frame",
+              "id": "K2YIS",
+              "name": "geoMidBlock4",
+              "width": 160,
+              "height": 80,
+              "fill": "#F97316",
+              "cornerRadius": 18
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nCX3P",
+          "name": "Environment",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "gap": 32,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "s74A1",
+              "name": "envText",
+              "width": 520,
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fB1ok",
+                  "name": "Geo Row",
+                  "width": "fill_container",
+                  "height": 18,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p3GgB",
+                      "name": "envShape1",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#F97316",
+                      "cornerRadius": 4
+                    },
+                    {
+                      "type": "frame",
+                      "id": "npYMP",
+                      "name": "envShape2",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#EC4899",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XCwV6",
+                      "name": "envShape3",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "#6366F1",
+                      "cornerRadius": 4
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "boJAS",
+                  "name": "envTitle",
+                  "fill": "#111827",
+                  "content": "環境資訊",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 36,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "wbMUh",
+                  "name": "envBody",
+                  "fill": "#374151",
+                  "content": "通風採光的遊戲空間、抗菌地墊、分齡教具區與戶外安全區。",
+                  "fontFamily": "Nunito",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "sDBHE",
+                  "name": "envFeatures",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZmarS",
+                      "name": "feat1",
+                      "fill": "#1F2937",
+                      "content": "• 視覺角落與閱讀區",
+                      "fontFamily": "Nunito",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RGimn",
+                      "name": "feat2",
+                      "fill": "#1F2937",
+                      "content": "• 感覺統合遊戲區",
+                      "fontFamily": "Nunito",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JMhac",
+                      "name": "feat3",
+                      "fill": "#1F2937",
+                      "content": "• 每日消毒與空氣循環",
+                      "fontFamily": "Nunito",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f29Lg",
+              "name": "Environment Carousel",
+              "width": 720,
+              "fill": "#E7F0FF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yHeTG",
+                  "name": "Environment Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "vbcreative",
+                    "link": "https://unsplash.com/@vbcreative",
+                    "author": "Vanessa Bucceri"
+                  },
+                  "width": "fill_container",
+                  "height": 230,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1555448049-67b919120e75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNTF8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 20
+                },
+                {
+                  "type": "frame",
+                  "id": "1a08e",
+                  "name": "envDots",
+                  "height": 16,
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pfqC8",
+                      "name": "envDot1",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#1F2937",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Ttizx",
+                      "name": "envDot2",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zgnoK",
+                      "name": "envDot3",
+                      "width": 10,
+                      "height": 10,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "osNWj",
+                  "name": "Carousel Controls",
+                  "width": "fill_container",
+                  "height": 24,
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GJfE8",
+                      "name": "envLeft",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        3,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KBkJd",
+                          "name": "envLeftText",
+                          "fill": "#111827",
+                          "content": "←",
+                          "fontFamily": "Nunito",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1enfV",
+                      "name": "Progress Track",
+                      "width": "fill_container",
+                      "height": 6,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hmMvh",
+                          "name": "Progress Fill",
+                          "width": 140,
+                          "height": 6,
+                          "fill": "#3B82F6",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MvsNV",
+                      "name": "envRight",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        3,
+                        8
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lw5ZD",
+                          "name": "envRightText",
+                          "fill": "#111827",
+                          "content": "→",
+                          "fontFamily": "Nunito",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r7s7x",
+                  "name": "Thumbnails",
+                  "width": "fill_container",
+                  "height": 36,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cday0",
+                      "name": "envThumb1",
+                      "width": 52,
+                      "height": 36,
+                      "fill": "#A7F3D0",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YgU5J",
+                      "name": "envThumb2",
+                      "width": 52,
+                      "height": 36,
+                      "fill": "#93C5FD",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VS6WH",
+                      "name": "envThumb3",
+                      "width": 52,
+                      "height": 36,
+                      "fill": "#FBCFE8",
+                      "cornerRadius": 8
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tRrUL",
+          "name": "Activities",
+          "width": "fill_container",
+          "height": 980,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "rKvLU",
+              "name": "Geo Row",
+              "width": "fill_container",
+              "height": 18,
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EPgEP",
+                  "name": "actShape1",
+                  "width": 18,
+                  "height": 18,
+                  "fill": "#F59E0B",
+                  "cornerRadius": 4
+                },
+                {
+                  "type": "frame",
+                  "id": "mykVM",
+                  "name": "actShape2",
+                  "width": 18,
+                  "height": 18,
+                  "fill": "#22C55E",
+                  "cornerRadius": 999
+                },
+                {
+                  "type": "frame",
+                  "id": "X74g1",
+                  "name": "actShape3",
+                  "width": 18,
+                  "height": 18,
+                  "fill": "#0EA5E9",
+                  "cornerRadius": 4
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0MVKI",
+              "name": "actHeader",
+              "width": "fill_container",
+              "height": 56,
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OliE6",
+                  "name": "actTitle",
+                  "fill": "#111827",
+                  "content": "活動紀錄",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 36,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "WcRMr",
+                  "name": "actTabs",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tDOkq",
+                      "name": "tab1",
+                      "fill": "#FFD166",
+                      "cornerRadius": 999,
+                      "padding": [
+                        8,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6POVF",
+                          "name": "tab1Text",
+                          "fill": "#1F2937",
+                          "content": "音樂時間",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dTjg9",
+                      "name": "tab2",
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "padding": [
+                        8,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Pcphw",
+                          "name": "tab2Text",
+                          "fill": "#374151",
+                          "content": "戶外探索",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "monxa",
+                      "name": "tab3",
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "padding": [
+                        8,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C6b8W",
+                          "name": "tab3Text",
+                          "fill": "#374151",
+                          "content": "美勞創作",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "inaNM",
+                  "name": "Filter",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5A7e6",
+                      "name": "filterLabel",
+                      "fill": "#6B7280",
+                      "content": "快速選擇",
+                      "fontFamily": "Nunito",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Jooj9",
+                      "name": "Select",
+                      "fill": "#F3F4F6",
+                      "cornerRadius": 12,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "9T7q0",
+                          "name": "filterSelectText",
+                          "fill": "#111827",
+                          "content": "全部活動",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "SQTaA",
+              "name": "actHint",
+              "fill": "#6B7280",
+              "content": "未選擇時顯示全部活動",
+              "fontFamily": "Nunito",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "auTwC",
+              "name": "actContent",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eXQCt",
+                  "name": "Activity Carousel",
+                  "width": 720,
+                  "height": 340,
+                  "fill": "#FFE4E6",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NhyUl",
+                      "name": "Activity Image",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "mparzuchowski",
+                        "link": "https://unsplash.com/@mparzuchowski",
+                        "author": "Michał Parzuchowski"
+                      },
+                      "width": "fill_container",
+                      "height": 240,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1575314113965-c6672a42b99c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 20
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J8JAI",
+                      "name": "actDots",
+                      "height": 16,
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vd30k",
+                          "name": "actDot1",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#1F2937",
+                          "cornerRadius": 999
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Xf26a",
+                          "name": "actDot2",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#D1D5DB",
+                          "cornerRadius": 999
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Bm2tt",
+                          "name": "actDot3",
+                          "width": 10,
+                          "height": 10,
+                          "fill": "#D1D5DB",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OwI4m",
+                      "name": "Carousel Controls",
+                      "width": "fill_container",
+                      "height": 24,
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LbR5T",
+                          "name": "actLeft",
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            3,
+                            8
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2ANTK",
+                              "name": "actLeftText",
+                              "fill": "#111827",
+                              "content": "←",
+                              "fontFamily": "Nunito",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yObGY",
+                          "name": "Progress Track",
+                          "width": "fill_container",
+                          "height": 6,
+                          "fill": "#E5E7EB",
+                          "cornerRadius": 999,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kgcZY",
+                              "name": "Progress Fill",
+                              "width": 160,
+                              "height": 6,
+                              "fill": "#F97316",
+                              "cornerRadius": 999
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Bq5Yn",
+                          "name": "actRight",
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            3,
+                            8
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EVMqh",
+                              "name": "actRightText",
+                              "fill": "#111827",
+                              "content": "→",
+                              "fontFamily": "Nunito",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8C4GV",
+                      "name": "Thumbnails",
+                      "width": "fill_container",
+                      "height": 36,
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mbQcL",
+                          "name": "actThumb1",
+                          "width": 52,
+                          "height": 36,
+                          "fill": "#FDBA74",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4GDmq",
+                          "name": "actThumb2",
+                          "width": 52,
+                          "height": 36,
+                          "fill": "#FBCFE8",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hpug8",
+                          "name": "actThumb3",
+                          "width": 52,
+                          "height": 36,
+                          "fill": "#C7D2FE",
+                          "cornerRadius": 8
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H3xh8",
+                  "name": "actDesc",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Kc3Ce",
+                      "name": "actDescTitle",
+                      "fill": "#111827",
+                      "content": "音樂時間｜節奏練習",
+                      "fontFamily": "Fredoka",
+                      "fontSize": 24,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jyclj",
+                      "name": "actDescBody",
+                      "fill": "#374151",
+                      "content": "孩子跟著節奏敲擊樂器，培養專注力與肢體協調。可在後台輸入標題與內容，前台即時顯示。",
+                      "fontFamily": "Nunito",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QQMxg",
+                      "name": "actMeta",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VMC0n",
+                          "name": "meta1",
+                          "fill": "#BAE6FD",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eMcx3",
+                              "name": "meta1Text",
+                              "fill": "#1F2937",
+                              "content": "日期：2026/03/16",
+                              "fontFamily": "Nunito",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sqLMN",
+                          "name": "meta2",
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 999,
+                          "padding": [
+                            6,
+                            12
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lhHPF",
+                              "name": "meta2Text",
+                              "fill": "#1F2937",
+                              "content": "年齡：2-4歲",
+                              "fontFamily": "Nunito",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fa2gN",
+              "name": "Activity Grid",
+              "width": "fill_container",
+              "height": 400,
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ONpEP",
+                  "name": "actCard1",
+                  "width": 380,
+                  "height": 240,
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YZUCj",
+                      "name": "Thumb",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#C7D2FE",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "NBC9e",
+                      "name": "actCard1Title",
+                      "fill": "#111827",
+                      "content": "戶外探索",
+                      "fontFamily": "Fredoka",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DGAAa",
+                      "name": "actCard1Body",
+                      "fill": "#6B7280",
+                      "content": "自然觀察與小任務",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Sv2e3",
+                  "name": "actCard2",
+                  "width": 380,
+                  "height": 240,
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ys9we",
+                      "name": "Thumb",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#FBCFE8",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "JlxFT",
+                      "name": "actCard2Title",
+                      "fill": "#111827",
+                      "content": "美勞創作",
+                      "fontFamily": "Fredoka",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4jeSt",
+                      "name": "actCard2Body",
+                      "fill": "#6B7280",
+                      "content": "剪貼與色彩練習",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y7cgw",
+                  "name": "actCard3",
+                  "width": 380,
+                  "height": 240,
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 18,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A9ssO",
+                      "name": "Thumb",
+                      "width": "fill_container",
+                      "height": 100,
+                      "fill": "#A7F3D0",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "5C3XM",
+                      "name": "actCard3Title",
+                      "fill": "#111827",
+                      "content": "音樂律動",
+                      "fontFamily": "Fredoka",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JYq33",
+                      "name": "actCard3Body",
+                      "fill": "#6B7280",
+                      "content": "節奏與合奏體驗",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ohtf8",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1F2937",
+          "cornerRadius": 20,
+          "gap": 32,
+          "padding": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "mXijw",
+              "name": "footTitle",
+              "fill": "#FFFFFF",
+              "content": "聯絡我們",
+              "fontFamily": "Fredoka",
+              "fontSize": 22,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "2HlQJ",
+              "name": "footInfo",
+              "layout": "vertical",
+              "gap": 6,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dkrCl",
+                  "name": "info1",
+                  "fill": "#E5E7EB",
+                  "content": "台中市北區幸福路 88 號",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "QCXx8",
+                  "name": "info2",
+                  "fill": "#E5E7EB",
+                  "content": "電話：04-1234-5678",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "RG8mL",
+                  "name": "info3",
+                  "fill": "#E5E7EB",
+                  "content": "LINE：@sunnynanny",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kGT6f",
+              "name": "footBadge",
+              "fill": "#FFD166",
+              "cornerRadius": 999,
+              "padding": [
+                8,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DdlmU",
+                  "name": "footBadgeText",
+                  "fill": "#1F2937",
+                  "content": "可預約試托",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "mwE2W",
+      "x": -2531,
+      "y": -3780,
+      "name": "Public - Mobile",
+      "width": 390,
+      "height": 2200,
+      "fill": "#FFF9F2",
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "c8j17",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFF1D6",
+          "cornerRadius": 18,
+          "gap": 12,
+          "padding": [
+            12,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "v6o8W",
+              "name": "mLogo",
+              "fill": "#1F2937",
+              "content": "Sunny Nanny",
+              "fontFamily": "Fredoka",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "WGGlu",
+              "name": "mMenu",
+              "fill": "#1F2937",
+              "content": "MENU",
+              "fontFamily": "Nunito",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mnTgz",
+          "name": "Geo Backdrop",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "gap": 8,
+          "padding": 10,
+          "children": [
+            {
+              "type": "frame",
+              "id": "7vciu",
+              "name": "mGeo1",
+              "width": 90,
+              "height": 50,
+              "fill": "#FF6B35",
+              "cornerRadius": 12
+            },
+            {
+              "type": "frame",
+              "id": "qVJIC",
+              "name": "mGeo2",
+              "width": 60,
+              "height": 60,
+              "fill": "#3B82F6",
+              "cornerRadius": 999
+            },
+            {
+              "type": "frame",
+              "id": "rRv9H",
+              "name": "mGeo3",
+              "width": 110,
+              "height": 50,
+              "fill": "#22C55E",
+              "cornerRadius": 12
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qiQzl",
+          "name": "Hero",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "5uXnn",
+              "name": "Chip",
+              "fill": "#E0F2FE",
+              "cornerRadius": 999,
+              "padding": [
+                4,
+                10
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UQGmg",
+                  "name": "mHeroChipText",
+                  "fill": "#0C4A6E",
+                  "content": "蒙特梭利 × 小班制",
+                  "fontFamily": "Nunito",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "IELAB",
+              "name": "mHeroTitle",
+              "fill": "#111827",
+              "content": "用遊戲與愛陪伴孩子成長",
+              "fontFamily": "Fredoka",
+              "fontSize": 30,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "Km4rn",
+              "name": "mHeroBody",
+              "fill": "#374151",
+              "content": "國際認證保母｜小班制照護｜每日回報",
+              "fontFamily": "Nunito",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "QWyBq",
+              "name": "Hero Carousel",
+              "width": "fill_container",
+              "height": 260,
+              "fill": "#FFE7D6",
+              "cornerRadius": 22,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 10,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x9sRw",
+                  "name": "Hero Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "samuelyongbo",
+                    "link": "https://unsplash.com/@samuelyongbo",
+                    "author": "Samuel Yongbo Kwon"
+                  },
+                  "width": "fill_container",
+                  "height": 150,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1722623256430-c4fb848dcaaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNTd8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 18
+                },
+                {
+                  "type": "frame",
+                  "id": "Vke0s",
+                  "name": "mDots",
+                  "height": 12,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ue1lb",
+                      "name": "mDot1",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#1F2937",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8aBVz",
+                      "name": "mDot2",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pVWHT",
+                      "name": "mDot3",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0Xc7U",
+                  "name": "Controls",
+                  "width": "fill_container",
+                  "height": 18,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UDwG9",
+                      "name": "mHeroLeft",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "3DG7f",
+                          "name": "mHeroLeftText",
+                          "fill": "#111827",
+                          "content": "←",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pEvqc",
+                      "name": "Progress",
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "f3abu",
+                          "name": "mHeroProgressFill",
+                          "width": 90,
+                          "height": 4,
+                          "fill": "#FF6B35",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v7wKJ",
+                      "name": "mHeroRight",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kjO7e",
+                          "name": "mHeroRightText",
+                          "fill": "#111827",
+                          "content": "→",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d1TY6",
+                  "name": "Thumbs",
+                  "width": "fill_container",
+                  "height": 28,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QSUbX",
+                      "name": "mHeroThumb1",
+                      "width": 36,
+                      "height": 28,
+                      "fill": "#FDE68A",
+                      "cornerRadius": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7jEhb",
+                      "name": "mHeroThumb2",
+                      "width": 36,
+                      "height": 28,
+                      "fill": "#FCA5A5",
+                      "cornerRadius": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Jcpz5",
+                      "name": "mHeroThumb3",
+                      "width": 36,
+                      "height": 28,
+                      "fill": "#93C5FD",
+                      "cornerRadius": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1NBIZ",
+              "name": "CTA Row",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QK8sQ",
+                  "name": "mCta1",
+                  "fill": "#FF6B35",
+                  "cornerRadius": 14,
+                  "padding": [
+                    8,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NHG7H",
+                      "name": "mCta1Text",
+                      "fill": "#FFFFFF",
+                      "content": "預約參觀",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NB6rN",
+                  "name": "mCta2",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 14,
+                  "padding": [
+                    8,
+                    14
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zZl24",
+                      "name": "mCta2Text",
+                      "fill": "#FF6B35",
+                      "content": "了解更多",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "trOX8",
+          "name": "About",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#FFFFFF",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "e3Ni6",
+              "name": "mAboutTitle",
+              "fill": "#111827",
+              "content": "保母介紹",
+              "fontFamily": "Fredoka",
+              "fontSize": 22,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "2uaVN",
+              "name": "mAboutBody",
+              "fill": "#374151",
+              "content": "王老師｜蒙特梭利理念｜兒童急救證照",
+              "fontFamily": "Nunito",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "TbwXI",
+              "name": "Portrait",
+              "metadata": {
+                "type": "unsplash",
+                "username": "europeana",
+                "link": "https://unsplash.com/@europeana",
+                "author": "Europeana"
+              },
+              "width": "fill_container",
+              "height": 160,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1748723940976-34bb94eaf075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNTl8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "cornerRadius": 20
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "250Yi",
+          "name": "Environment",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#FFFFFF",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 10,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "MVE26",
+              "name": "mEnvTitle",
+              "fill": "#111827",
+              "content": "環境資訊",
+              "fontFamily": "Fredoka",
+              "fontSize": 22,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "oPOxj",
+              "name": "mEnvBody",
+              "fill": "#374151",
+              "content": "通風採光、分齡教具區與戶外安全區。",
+              "fontFamily": "Nunito",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "fFTWt",
+              "name": "Env Carousel",
+              "width": "fill_container",
+              "height": 180,
+              "fill": "#E7F0FF",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KkWe0",
+                  "name": "Env Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "wocintechchat",
+                    "link": "https://unsplash.com/@wocintechchat",
+                    "author": "Christina @ wocintechchat.com M"
+                  },
+                  "width": "fill_container",
+                  "height": 120,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1573496799822-b0557c9e2f41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNjV8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 16
+                },
+                {
+                  "type": "frame",
+                  "id": "3Xbtv",
+                  "name": "mEnvDots",
+                  "height": 10,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "K3GYn",
+                      "name": "mEnvDot1",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#1F2937",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WYH98",
+                      "name": "mEnvDot2",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VI8ZY",
+                      "name": "mEnvDot3",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YozJz",
+                  "name": "Controls",
+                  "width": "fill_container",
+                  "height": 16,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sAJB5",
+                      "name": "mEnvLeft",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7RcSE",
+                          "name": "mEnvLeftText",
+                          "fill": "#111827",
+                          "content": "←",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7ih5i",
+                      "name": "mEnvProgress",
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QNqtu",
+                          "name": "mEnvProgressFill",
+                          "width": 70,
+                          "height": 4,
+                          "fill": "#3B82F6",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5ssoB",
+                      "name": "mEnvRight",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "u8H9O",
+                          "name": "mEnvRightText",
+                          "fill": "#111827",
+                          "content": "→",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oDh1W",
+          "name": "Activities",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "wT2tJ",
+              "name": "mActTitle",
+              "fill": "#111827",
+              "content": "活動紀錄",
+              "fontFamily": "Fredoka",
+              "fontSize": 22,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "hNWOi",
+              "name": "mTabs",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8M9lT",
+                  "name": "mTab1",
+                  "fill": "#FFD166",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MW8z4",
+                      "name": "mTab1Text",
+                      "fill": "#1F2937",
+                      "content": "音樂時間",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HsCj3",
+                  "name": "mTab2",
+                  "fill": "#E5E7EB",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RZFAE",
+                      "name": "mTab2Text",
+                      "fill": "#374151",
+                      "content": "戶外探索",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YCBdw",
+                  "name": "mTab3",
+                  "fill": "#E5E7EB",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XP8MV",
+                      "name": "mTab3Text",
+                      "fill": "#374151",
+                      "content": "美勞創作",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "w84Gn",
+              "name": "mActHint",
+              "fill": "#6B7280",
+              "content": "未選擇時顯示全部活動",
+              "fontFamily": "Nunito",
+              "fontSize": 11,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "GJ1p4",
+              "name": "Activity Carousel",
+              "width": "fill_container",
+              "height": 230,
+              "fill": "#FFE4E6",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ascO0",
+                  "name": "Activity Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "ucaslexander",
+                    "link": "https://unsplash.com/@ucaslexander",
+                    "author": "Lucas Alexander"
+                  },
+                  "width": "fill_container",
+                  "height": 120,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1620398722262-969d8f2bc875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzM2MjkxNjd8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 16
+                },
+                {
+                  "type": "frame",
+                  "id": "0q6bg",
+                  "name": "mActDots",
+                  "height": 10,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d17NA",
+                      "name": "mActDot1",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#1F2937",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tCK3l",
+                      "name": "mActDot2",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    },
+                    {
+                      "type": "frame",
+                      "id": "s4tdm",
+                      "name": "mActDot3",
+                      "width": 8,
+                      "height": 8,
+                      "fill": "#D1D5DB",
+                      "cornerRadius": 999
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o8CdO",
+                  "name": "Controls",
+                  "width": "fill_container",
+                  "height": 16,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G6unb",
+                      "name": "mActLeft",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mlMMS",
+                          "name": "mActLeftText",
+                          "fill": "#111827",
+                          "content": "←",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t4hfo",
+                      "name": "mActProgress",
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 999,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Frg3Y",
+                          "name": "mActProgressFill",
+                          "width": 80,
+                          "height": 4,
+                          "fill": "#F97316",
+                          "cornerRadius": 999
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fSEVx",
+                      "name": "mActRight",
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 999,
+                      "padding": [
+                        2,
+                        6
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yT3uT",
+                          "name": "mActRightText",
+                          "fill": "#111827",
+                          "content": "→",
+                          "fontFamily": "Nunito",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lzdcG",
+                  "name": "Thumbs",
+                  "width": "fill_container",
+                  "height": 24,
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DqYMR",
+                      "name": "mActThumb1",
+                      "width": 32,
+                      "height": 24,
+                      "fill": "#FDBA74",
+                      "cornerRadius": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dZJLG",
+                      "name": "mActThumb2",
+                      "width": 32,
+                      "height": 24,
+                      "fill": "#FBCFE8",
+                      "cornerRadius": 6
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NgTUb",
+                      "name": "mActThumb3",
+                      "width": 32,
+                      "height": 24,
+                      "fill": "#C7D2FE",
+                      "cornerRadius": 6
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Ehg6E",
+              "name": "mActDesc",
+              "fill": "#374151",
+              "content": "音樂時間｜節奏練習，後台可更新標題與介紹。",
+              "fontFamily": "Nunito",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "tFlQ5",
+              "name": "Filter",
+              "width": "fill_container",
+              "height": 32,
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "0ZTz6",
+                  "name": "mFilterLabel",
+                  "fill": "#6B7280",
+                  "content": "快速選擇",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "McCn6",
+                  "name": "mFilterSelect",
+                  "fill": "#F3F4F6",
+                  "cornerRadius": 10,
+                  "padding": [
+                    6,
+                    10
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aMeAt",
+                      "name": "mFilterText",
+                      "fill": "#111827",
+                      "content": "全部活動",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gz2io",
+              "name": "Activity List",
+              "width": "fill_container",
+              "height": 200,
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ELoKN",
+                  "name": "mListCard1",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 14,
+                  "gap": 10,
+                  "padding": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "3J5Lx",
+                      "name": "mListThumb1",
+                      "width": 80,
+                      "height": 60,
+                      "fill": "#C7D2FE",
+                      "cornerRadius": 10
+                    },
+                    {
+                      "type": "text",
+                      "id": "WQ4Di",
+                      "name": "mListText1",
+                      "fill": "#111827",
+                      "content": "戶外探索｜自然觀察",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d8aui",
+                  "name": "mListCard2",
+                  "width": "fill_container",
+                  "height": 80,
+                  "fill": "#F8FAFC",
+                  "cornerRadius": 14,
+                  "gap": 10,
+                  "padding": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OkghS",
+                      "name": "mListThumb2",
+                      "width": 80,
+                      "height": 60,
+                      "fill": "#FBCFE8",
+                      "cornerRadius": 10
+                    },
+                    {
+                      "type": "text",
+                      "id": "H6VGN",
+                      "name": "mListText2",
+                      "fill": "#111827",
+                      "content": "美勞創作｜剪貼",
+                      "fontFamily": "Nunito",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "lZnQx",
+          "name": "Geo Backdrop",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "gap": 8,
+          "padding": 10,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Ky98N",
+              "name": "mGeoM1",
+              "width": 90,
+              "height": 50,
+              "fill": "#EC4899",
+              "cornerRadius": 12
+            },
+            {
+              "type": "frame",
+              "id": "o2H0Q",
+              "name": "mGeoM2",
+              "width": 60,
+              "height": 60,
+              "fill": "#0EA5E9",
+              "cornerRadius": 999
+            },
+            {
+              "type": "frame",
+              "id": "h9Cdr",
+              "name": "mGeoM3",
+              "width": 110,
+              "height": 50,
+              "fill": "#14B8A6",
+              "cornerRadius": 12
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fDnd1",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1F2937",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 6,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "uq7sP",
+              "name": "mFootTitle",
+              "fill": "#FFFFFF",
+              "content": "聯絡我們",
+              "fontFamily": "Fredoka",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "5WNvF",
+              "name": "mFootInfo",
+              "fill": "#E5E7EB",
+              "content": "台中市北區幸福路 88 號｜04-1234-5678",
+              "fontFamily": "Nunito",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "q7rlI",
+      "x": 230,
+      "y": -4200,
+      "name": "Admin - Desktop",
+      "width": 1440,
+      "height": 1800,
+      "fill": "#F7F7FB",
+      "layout": "vertical",
+      "gap": 32,
+      "padding": 32,
+      "children": [
+        {
+          "type": "frame",
+          "id": "1F7Mr",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "gap": 16,
+          "padding": [
+            12,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "1PBzb",
+              "name": "adminTitle",
+              "fill": "#111827",
+              "content": "後台管理",
+              "fontFamily": "Fredoka",
+              "fontSize": 22,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "VmtsZ",
+              "name": "adminBadge",
+              "fill": "#E0E7FF",
+              "cornerRadius": 999,
+              "padding": [
+                6,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MTJv3",
+                  "name": "adminBadgeText",
+                  "fill": "#1F2937",
+                  "content": "Admin",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IaOvO",
+          "name": "Body",
+          "width": "fill_container",
+          "height": 1600,
+          "gap": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "IPhCX",
+              "name": "Sidebar",
+              "width": 240,
+              "height": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 20,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "T3uWS",
+                  "name": "sideTitle",
+                  "fill": "#6B7280",
+                  "content": "功能選單",
+                  "fontFamily": "Nunito",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "r2O9k",
+                  "name": "sideItem1",
+                  "fill": "#111827",
+                  "content": "前端內容管理",
+                  "fontFamily": "Nunito",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "2ERBl",
+                  "name": "sideItem2",
+                  "fill": "#374151",
+                  "content": "活動新增/編輯",
+                  "fontFamily": "Nunito",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "4EWIx",
+                  "name": "sideItem3",
+                  "fill": "#374151",
+                  "content": "相簿管理",
+                  "fontFamily": "Nunito",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IkdSx",
+              "name": "Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X8K0k",
+                  "name": "contentTitle",
+                  "fill": "#111827",
+                  "content": "活動新增",
+                  "fontFamily": "Fredoka",
+                  "fontSize": 24,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "dpYMu",
+                  "name": "Activity Form",
+                  "width": "fill_container",
+                  "height": 360,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "O8p6B",
+                      "name": "card1Title",
+                      "fill": "#111827",
+                      "content": "輸入活動標題與介紹文字",
+                      "fontFamily": "Nunito",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "8RNTY",
+                      "name": "field1",
+                      "fill": "#6B7280",
+                      "content": "活動標題",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MWzn4",
+                      "name": "Title Input",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F3F4F6",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "SG73r",
+                      "name": "field2",
+                      "fill": "#6B7280",
+                      "content": "活動介紹",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BYf46",
+                      "name": "Description Input",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#F3F4F6",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "etX0t",
+                      "name": "field3",
+                      "fill": "#6B7280",
+                      "content": "活動照片（可多張）",
+                      "fontFamily": "Nunito",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ozGB9",
+                      "name": "Upload",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "#EEF2FF",
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "w7kk0",
+                      "name": "card1Btn",
+                      "fill": "#FF6B35",
+                      "cornerRadius": 14,
+                      "padding": [
+                        10,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "udQM8",
+                          "name": "card1BtnText",
+                          "fill": "#FFFFFF",
+                          "content": "發佈到前台",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IkPrG",
+                  "name": "Front Content",
+                  "width": "fill_container",
+                  "height": 200,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yqklI",
+                      "name": "card2Title",
+                      "fill": "#111827",
+                      "content": "前端區塊內容管理",
+                      "fontFamily": "Nunito",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EZCbm",
+                      "name": "card2Body",
+                      "fill": "#6B7280",
+                      "content": "可更新保母介紹、環境資訊、聯絡資料與首頁標語。",
+                      "fontFamily": "Nunito",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qP3jT",
+                  "name": "Activity List",
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BkQfl",
+                      "name": "listTitle",
+                      "fill": "#111827",
+                      "content": "活動清單",
+                      "fontFamily": "Nunito",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K4XOt",
+                      "name": "listRow1",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F9FAFB",
+                      "cornerRadius": 12,
+                      "gap": 12,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g8hLo",
+                          "name": "listRow1Text",
+                          "fill": "#111827",
+                          "content": "音樂時間｜節奏練習",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7dkes",
+                          "name": "listRow1Tag",
+                          "fill": "#E0E7FF",
+                          "cornerRadius": 999,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bTP2R",
+                              "name": "listRow1TagText",
+                              "fill": "#3730A3",
+                              "content": "已上架",
+                              "fontFamily": "Nunito",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "2RlwJ",
+                      "name": "listRow2",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F9FAFB",
+                      "cornerRadius": 12,
+                      "gap": 12,
+                      "padding": [
+                        10,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5LLTn",
+                          "name": "listRow2Text",
+                          "fill": "#111827",
+                          "content": "戶外探索｜自然觀察",
+                          "fontFamily": "Nunito",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pmMw2",
+                          "name": "listRow2Tag",
+                          "fill": "#FEF3C7",
+                          "cornerRadius": 999,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "6bEOf",
+                              "name": "listRow2TagText",
+                              "fill": "#92400E",
+                              "content": "草稿",
+                              "fontFamily": "Nunito",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Rz1sN",
+                  "name": "Live Preview",
+                  "width": "fill_container",
+                  "height": 240,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "4KUVy",
+                      "name": "previewTitle",
+                      "fill": "#111827",
+                      "content": "即時預覽",
+                      "fontFamily": "Nunito",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kOqkJ",
+                      "name": "previewFrame",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#FFE4E6",
+                      "cornerRadius": 16
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "tbnBb",
+      "x": 1983,
+      "y": -4050,
+      "name": "Admin - Mobile",
+      "width": 390,
+      "height": 1500,
+      "fill": "#F7F7FB",
+      "layout": "vertical",
+      "gap": 24,
+      "padding": 20,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ztCMy",
+          "name": "Header",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "gap": 12,
+          "padding": [
+            12,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "W0egy",
+              "name": "amTitle",
+              "fill": "#111827",
+              "content": "後台管理",
+              "fontFamily": "Fredoka",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aSomc",
+          "name": "amTabs",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "DItF4",
+              "name": "amTab1",
+              "fill": "#FFD166",
+              "cornerRadius": 999,
+              "padding": [
+                6,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Q4hoo",
+                  "name": "amTab1Text",
+                  "fill": "#1F2937",
+                  "content": "活動新增",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SRZZg",
+              "name": "amTab2",
+              "fill": "#E5E7EB",
+              "cornerRadius": 999,
+              "padding": [
+                6,
+                12
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LiU2j",
+                  "name": "amTab2Text",
+                  "fill": "#374151",
+                  "content": "前端內容",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "trEbR",
+          "name": "Form",
+          "width": "fill_container",
+          "height": 340,
+          "fill": "#FFFFFF",
+          "cornerRadius": 18,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "htawZ",
+              "name": "amField1",
+              "fill": "#6B7280",
+              "content": "活動標題",
+              "fontFamily": "Nunito",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "mgImV",
+              "name": "amInput1",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "#F3F4F6",
+              "cornerRadius": 10
+            },
+            {
+              "type": "text",
+              "id": "HelYj",
+              "name": "amField2",
+              "fill": "#6B7280",
+              "content": "活動介紹",
+              "fontFamily": "Nunito",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "5MvVm",
+              "name": "amInput2",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#F3F4F6",
+              "cornerRadius": 10
+            },
+            {
+              "type": "frame",
+              "id": "NZneo",
+              "name": "amBtn",
+              "fill": "#FF6B35",
+              "cornerRadius": 12,
+              "padding": [
+                8,
+                14
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "awthC",
+                  "name": "amBtnText",
+                  "fill": "#FFFFFF",
+                  "content": "發佈",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "SLmFk",
+          "name": "amPreviewTitle",
+          "fill": "#111827",
+          "content": "前台預覽",
+          "fontFamily": "Fredoka",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "R6jT0",
+          "name": "Preview",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "#FFE4E6",
+          "cornerRadius": 16
+        },
+        {
+          "type": "frame",
+          "id": "1QRqQ",
+          "name": "Activity List",
+          "width": "fill_container",
+          "height": 180,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "15spk",
+              "name": "amListTitle",
+              "fill": "#111827",
+              "content": "活動清單",
+              "fontFamily": "Nunito",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "KuEvm",
+              "name": "amListRow",
+              "width": "fill_container",
+              "height": 36,
+              "fill": "#F9FAFB",
+              "cornerRadius": 10,
+              "gap": 8,
+              "padding": [
+                8,
+                10
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mzZz5",
+                  "name": "amListRowText",
+                  "fill": "#111827",
+                  "content": "音樂時間｜節奏練習",
+                  "fontFamily": "Nunito",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "ijax9",
+                  "name": "amListTag",
+                  "fill": "#E0E7FF",
+                  "cornerRadius": 999,
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rifpP",
+                      "name": "amListTagText",
+                      "fill": "#3730A3",
+                      "content": "已上架",
+                      "fontFamily": "Nunito",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "Mode": [
+      "Light",
+      "Dark"
+    ]
+  },
+  "variables": {
+    "--sidebar": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E7E8E5"
+        },
+        {
+          "value": "#18181b",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#666666"
+        },
+        {
+          "value": "#fafafa",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#18181b"
+        },
+        {
+          "value": "#18181b",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-primary-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#fafafa"
+        },
+        {
+          "value": "#fafafa",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#CBCCC9"
+        },
+        {
+          "value": "#ffffff1a",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-accent": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#CBCCC9"
+        },
+        {
+          "value": "#2a2a30",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-accent-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#18181b"
+        },
+        {
+          "value": "#fafafa",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--sidebar-ring": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#71717a"
+        },
+        {
+          "value": "#71717a",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--background": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F2F3F0"
+        },
+        {
+          "value": "#111111",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--card": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF"
+        },
+        {
+          "value": "#1A1A1A",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--card-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--popover": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF"
+        },
+        {
+          "value": "#1A1A1A",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--popover-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FF8400"
+        },
+        {
+          "value": "#FF8400",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--primary-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#111111",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--secondary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E7E8E5"
+        },
+        {
+          "value": "#2E2E2E",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--secondary-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--muted": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F2F3F0"
+        },
+        {
+          "value": "#2E2E2E",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--muted-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#666666"
+        },
+        {
+          "value": "#B8B9B6",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--accent": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F2F3F0"
+        },
+        {
+          "value": "#111111",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--accent-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111111"
+        },
+        {
+          "value": "#F2F3F0",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--destructive": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#D93C15"
+        },
+        {
+          "value": "#FF5C33",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#CBCCC9"
+        },
+        {
+          "value": "#2E2E2E",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--input": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#CBCCC9"
+        },
+        {
+          "value": "#2E2E2E",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--ring": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#666666"
+        },
+        {
+          "value": "#666666",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--black": {
+      "type": "color",
+      "value": "#000000"
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "JetBrains Mono"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Geist"
+    },
+    "--radius-none": {
+      "type": "number",
+      "value": 0
+    },
+    "--radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "--color-success": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DFE6E1"
+        },
+        {
+          "value": "#222924",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-success-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#004D1A"
+        },
+        {
+          "value": "#B6FFCE",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-warning": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E9E3D8"
+        },
+        {
+          "value": "#291C0F",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-warning-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#804200"
+        },
+        {
+          "value": "#FF8400",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-error": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E5DCDA"
+        },
+        {
+          "value": "#24100B",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-error-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#8C1C00"
+        },
+        {
+          "value": "#FF5C33",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-info": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DFDFE6"
+        },
+        {
+          "value": "#222229",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--color-info-foreground": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#000066"
+        },
+        {
+          "value": "#B2B2FF",
+          "theme": {
+            "Mode": "Dark"
+          }
+        }
+      ]
+    },
+    "--radius-m": {
+      "type": "number",
+      "value": 16
+    }
+  }
+}

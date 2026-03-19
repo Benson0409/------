@@ -1,0 +1,48 @@
+/* WhyUs.css */
+.why-us {
+  background-color: #fff;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  text-align: center;
+}
+
+.why-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.why-icon-pill {
+  background-color: var(--color-sage-light);
+  color: var(--color-sage);
+  padding: 1.5rem 2.5rem;
+  border-radius: 50px;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-icon-pill .material-symbols-outlined {
+  font-size: 3rem;
+}
+
+.why-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.why-card p {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+}
+
+@media (max-width: 992px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
